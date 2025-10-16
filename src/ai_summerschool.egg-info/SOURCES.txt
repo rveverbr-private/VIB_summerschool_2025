@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/ai_summerschool/__init__.py
+src/ai_summerschool/paths.py
+src/ai_summerschool.egg-info/PKG-INFO
+src/ai_summerschool.egg-info/SOURCES.txt
+src/ai_summerschool.egg-info/dependency_links.txt
+src/ai_summerschool.egg-info/top_level.txt
